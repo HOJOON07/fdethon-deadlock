@@ -4,3 +4,7 @@ node_modules/
 *.csv
 *.xlsx
 *.xls
+dump-*.md
+input-*.json
+.strata-state.json
+participant-kit/practice-data/
